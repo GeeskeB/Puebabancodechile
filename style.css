@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.contenedor {
+    width: 750px;
+    margin: 0 auto;
+    background-color:palevioletred;
+    padding: 10px;
+    border: 2 solid purple;
+}
+
+h1 {
+    text-align: center;
+    margin: 10px;
+}
+
+.fila {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+#fila-1 {
+    background-color: chocolate;
+
+
+}
+
+#fila-2 {
+    background-color: deepskyblue;
+
+}
+
+#fila-3 {
+    background-color: mediumaquamarine;
+}
+
+#fila-1 img{
+    width: 150px;
+    height: 200px;
+}
+ 
+#fila-2 img{
+    width: 200px;
+    height: 200px;
+}
+
+#fila-3 img {
+    width: 160px;
+    height: 180px;
+}
+
+footer{
+    background-color: blueviolet;
+    text-align: center;
+    padding: 8px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 14px;
+}
